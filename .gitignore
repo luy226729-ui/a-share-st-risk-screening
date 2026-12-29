@@ -1,0 +1,25 @@
+# Local data and analysis outputs
+*.csv
+*.tsv
+*.xlsx
+*.hyper
+*.twb
+*.twbx
+*.joblib
+*.pkl
+*.parquet
+*.zip
+*.sql.gz
+data/*
+!data/README.md
+outputs/
+audit_private/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.my.cnf
+.DS_Store
+Thumbs.db
