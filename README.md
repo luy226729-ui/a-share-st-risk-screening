@@ -1,6 +1,6 @@
 # A 股 ST 风险预警与核查排序
 
-[完整分析 Notebook](preview/README.md)) · [数据与字段说明](data/README.md) · [SQL 执行顺序](sql/README.md)
+[完整分析 Notebook](preview/README.md) · [数据与字段说明](data/README.md) · [SQL 执行顺序](sql/README.md)
 
 ## 项目设计来源
 
